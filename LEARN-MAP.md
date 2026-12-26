@@ -1,8 +1,20 @@
 # SC-300 labs mapped to Microsoft Learn
 
+## Start here: practice test
+
+### [Launch the SC-300 practice test](https://aka.ms/SC300-PA)
+
+1. Open the link, which goes to AI Skills Navigator, Microsoft's new practice site.
+2. Sign in. The test can't be launched until you do.
+3. Launch the Practice Assessment.
+
+To see how the real exam screens work, try the [exam sandbox](https://aka.ms/examdemo). Skip the older practice test on Microsoft Learn, which Microsoft no longer updates.
+
+## About this map
+
 Unofficial study notes for this fork, made 2026-12-26. They match each lab to its Microsoft Learn module, using the [study guide](https://learn.microsoft.com/credentials/certifications/resources/study-guides/sc-300) objectives as of 2026-10-28. The labs were last changed 2026-08-13, before those objectives.
 
-Take the [practice assessment](https://aka.ms/SC300-PA) first, then work on the areas you miss. Start with [00](Instructions/Labs/Lab_00_SetUpLabResources.md) (setup), in a trial or developer tenant only.
+Take the practice test first, then work on the areas you miss. For the labs, start with [00](Instructions/Labs/Lab_00_SetUpLabResources.md) (setup), in a trial or developer tenant only.
 
 ## Implement and manage user identities (20 to 25%)
 
